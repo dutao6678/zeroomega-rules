@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-11-29 20:33:28 UTC
+! Generated: 2026-11-30 08:26:54 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -22548,6 +22548,7 @@ iipdigital.usembassy.gov
 ||snjulebu.com
 ||snk-corp.co.jp
 ||snk-corp.info
+||snkesports.com
 ||snkplaymore.info
 ||snmc.io
 ||snow.me
