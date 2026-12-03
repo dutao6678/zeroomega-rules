@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-02 02:36:48 UTC
+! Generated: 2026-12-03 07:26:31 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -24685,6 +24685,7 @@ iipdigital.usembassy.gov
 ||viacomcbspressexpress.com
 ||viber.co
 ||viber.me
+||vibes.ai
 ||video-jav.net
 ||video-one.com
 ||video.fc2.com
@@ -26617,6 +26618,7 @@ iipdigital.usembassy.gov
 ||yb-payment.ru
 ||yccdn.ru
 ||yclients.com
+||yclients.ru
 ||ycombinator.com
 ||ydb.tech
 ||ydn.com.tw
