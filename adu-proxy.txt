@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-04 07:57:19 UTC
+! Generated: 2026-12-04 20:52:43 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -70,11 +70,11 @@
 ||myfonts.com
 ||fontspring.com
 ! ################ GFWLIST ################
-! Checksum: B+pukUJsG8cHACpSKTZn9Q
+! Checksum: TpLu2+FBSg6KCdVYCeJZmA
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: Fri, 27 Nov 2026 10:49:03 +0000
+! Last Modified: Fri, 04 Dec 2026 09:44:13 +0000
 !
 ! HomePage: https://github.com/gfwlist/gfwlist
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -370,6 +370,7 @@
 ||r-pool.net
 ||w-pool.com
 !----------------------IDN----------------------
+||xn--tiq30f9x7a5ym3tz.com
 ||xn--kcrv3utim32hx9f6qe.com
 ||xn--1jqvh729avzfcy2d8ummib.com
 ||xn--9iqy04a7fi01l.com
@@ -3452,6 +3453,7 @@ iipdigital.usembassy.gov
 ||pximg.net
 ||python.com.tw
 !--------------------QQ-------------------------
+||qgcmz.com
 ||qingse.one
 ||qobuz.com
 ||quakemachinex.com
@@ -4280,6 +4282,7 @@ iipdigital.usembassy.gov
 ||vrporn.com
 ||vtunnel.com
 !--------------------WW-------------------------
+||waifulabs.com
 ||womany.net
 ||wallhaven.cc
 ||wtfpass.com
