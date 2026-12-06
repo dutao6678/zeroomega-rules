@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-05 20:31:40 UTC
+! Generated: 2026-12-06 07:37:34 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -8892,6 +8892,9 @@ iipdigital.usembassy.gov
 ||bybit-global.com
 ||bybit.biz
 ||bybit.cloud
+||bybit.eu
+||bybit.kz
+||bybit.org
 ||bybitglobal.com
 ||bycbe.com
 ||bycsi.com
@@ -12313,7 +12316,9 @@ iipdigital.usembassy.gov
 ||fetlife.com
 ||ff.im
 ||ffacebook.com
+||ffbbbdc6d3c353211fe2ba39c9f744cd.com
 ||ffddff.com
+||ffe390afd658c19dcbf707e0597b846d.de
 ||fffdm.com
 ||fffucked.com
 ||fflick.com
@@ -25769,6 +25774,7 @@ iipdigital.usembassy.gov
 ||wsjplus.com
 ||wsjshop.com
 ||wsjwine.com
+||wsot2022.com
 ||wtfpeople.com
 ||wtmobile.com
 ||wto.org
