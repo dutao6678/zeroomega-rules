@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-10 22:48:55 UTC
+! Generated: 2026-12-11 15:10:13 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -70,11 +70,11 @@
 ||myfonts.com
 ||fontspring.com
 ! ################ GFWLIST ################
-! Checksum: TpLu2+FBSg6KCdVYCeJZmA
+! Checksum: l1pLksBmbaIl+hDIYPuEYg
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: Fri, 04 Dec 2026 09:44:13 +0000
+! Last Modified: Fri, 11 Dec 2026 10:07:29 +0000
 !
 ! HomePage: https://github.com/gfwlist/gfwlist
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -1527,6 +1527,7 @@ iipdigital.usembassy.gov
 !--boxun.azurewebsites.net doesn't exist.
 ||boxun*.azurewebsites.net
 !--------------------BB-------------------------
+||buygpt.pro
 ||boylove.cc
 ||blue-plus.net
 ||briarproject.org
@@ -1698,6 +1699,7 @@ iipdigital.usembassy.gov
 ||bwh1.net
 ||bypasscensorship.org
 !--------------------CC-------------------------
+||cohere.com
 ||cnyes.com
 ||cmoney.tw
 ||cmmedia.com.tw
@@ -9694,7 +9696,6 @@ iipdigital.usembassy.gov
 ||coedcherry.com
 ||coeteco.jp
 ||cohere.ai
-||cohere.com
 ||coinalyze.net
 ||coindesk.com
 ||coingate.com
