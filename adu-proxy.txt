@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-14 14:10:44 UTC
+! Generated: 2026-12-15 13:57:52 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -5801,6 +5801,7 @@ iipdigital.usembassy.gov
 ||alexanderstreet.com
 ||alfa.me
 ||alfabank.ru
+||alfabank.sale
 ||alfabank.st
 ||alfadirect.ru
 ||alfera.com.hk
@@ -23300,6 +23301,7 @@ iipdigital.usembassy.gov
 ||t-ofp.ru
 ||t-pulse.ru
 ||t-splines.com
+||t-static-wv.ru
 ||t-static.ru
 ||t-stekovka.ru
 ||t-tech.dev
@@ -23380,6 +23382,7 @@ iipdigital.usembassy.gov
 ||taylorfrancis.com
 ||tb-esim.ru
 ||tb.pro
+||tb.ru
 ||tbank-online.com
 ||tbank.ru
 ||tbib.org
