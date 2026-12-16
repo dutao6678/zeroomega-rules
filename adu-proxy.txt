@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-15 13:57:52 UTC
+! Generated: 2026-12-16 08:36:03 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -23756,6 +23756,7 @@ iipdigital.usembassy.gov
 ||timestalks.com
 ||timeweb.cloud
 ||timeweb.com
+||timeweb.org
 ||timeweb.tech
 ||timewebcloud.kz
 ||timi1.me
@@ -24135,8 +24136,11 @@ iipdigital.usembassy.gov
 ||tvpromise.com
 ||tw-blog.com
 ||tw01.org
+||tw1.ru
+||tw1.su
 ||tw985.com
 ||twavking.com
+||twc1.net
 ||twca.com.tw
 ||twcomix.com
 ||twcstorage.ru
@@ -24311,6 +24315,7 @@ iipdigital.usembassy.gov
 ||uncyclopedia.tw
 ||underhentai.net
 ||underlords.com
+||undetectable.ai
 ||unext-info.jp
 ||unext.co.jp
 ||unext.jp
@@ -25471,6 +25476,7 @@ iipdigital.usembassy.gov
 ||webofscience.com
 ||webpass.net
 ||website-files.com
+||webtm.ru
 ||webtoons.com
 ||webtoonscorp.com
 ||webtype.com
@@ -26761,6 +26767,7 @@ iipdigital.usembassy.gov
 ||youtrack.cloud
 ||youtrannytube.com
 ||youtube
+||youtube-3rd-party.com
 ||youtube.ae
 ||youtube.al
 ||youtube.am
