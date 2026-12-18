@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-18 12:49:43 UTC
+! Generated: 2026-12-18 22:00:21 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -70,11 +70,11 @@
 ||myfonts.com
 ||fontspring.com
 ! ################ GFWLIST ################
-! Checksum: 971CwraoGcPRrCpISoufMg
+! Checksum: /8bUZ3+GzToPsCPXQbbmgg
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: Thu, 17 Dec 2026 13:58:08 +0000
+! Last Modified: Fri, 18 Dec 2026 13:58:24 +0000
 !
 ! HomePage: https://github.com/gfwlist/gfwlist
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -2067,6 +2067,7 @@ iipdigital.usembassy.gov
 ||dynawebinc.com
 ||dysfz.cc
 !--------------------EE-------------------------
+||ehgt.org
 ||e-info.org.tw
 ||movie.eroterest.net
 ||edigest.hk
@@ -2581,6 +2582,7 @@ iipdigital.usembassy.gov
 ||hypothes.is
 ||ebook.hyread.com.tw
 !--------------------II-------------------------
+||itsacg.com
 ||ipac.global
 ||infosec.exchange
 ||investing.com
@@ -3077,6 +3079,7 @@ iipdigital.usembassy.gov
 ||mypopescu.com
 ||myspacecdn.com
 !--------------------NN-------------------------
+||nhentai.com
 ||nextapple.com
 ||njavtv.com
 ||njav.tv
@@ -3865,7 +3868,6 @@ iipdigital.usembassy.gov
 ||token.im
 ||tokenlon.im
 ||tokenplus.app
-@@||*.tokenplus.app
 ||tardigrade.io
 ||torrentgalaxy.to
 ||tomp3.cc
@@ -11432,7 +11434,6 @@ iipdigital.usembassy.gov
 ||egmontbooks.co.uk
 ||egotastic.com
 ||egta.com
-||ehgt.org
 ||ehtracker.org
 ||ehv.cc
 ||ehwiki.org
@@ -18877,7 +18878,6 @@ iipdigital.usembassy.gov
 ||ngrok.io
 ||ngrok.pizza
 ||ngrok.pro
-||nhentai.com
 ||nhentai.io
 ||nhentai.to
 ||nhentai.xxx
