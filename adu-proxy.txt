@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-19 21:21:09 UTC
+! Generated: 2026-12-20 05:04:31 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -8576,6 +8576,7 @@ iipdigital.usembassy.gov
 ||bokepvidz.com
 ||boldgrid.com
 ||bollywoodlife.com
+||bolt.new
 ||boltdns.net
 ||bondagecomixxx.net
 ||bondagesex-xxx.com
@@ -13604,6 +13605,8 @@ iipdigital.usembassy.gov
 ||gopivotal.com
 ||gopivotal.net
 ||goporngate.com
+||goq.co.jp
+||goqsystem.com
 ||goragay.com
 ||gordonmoore.com
 ||gorin.jp
@@ -16843,6 +16846,9 @@ iipdigital.usembassy.gov
 ||lostbetsgames.com
 ||lotcrap.com
 ||louisvuitton.com
+||lovable.app
+||lovable.dev
+||lovableproject.com
 ||love-sextoys.co.uk
 ||love4porn.com
 ||love6.tv
@@ -22245,6 +22251,7 @@ iipdigital.usembassy.gov
 ||sh-xuxingda.com
 ||sh83.xyz
 ||shadbase.com
+||shadcn.com
 ||shadowcomplex.com
 ||shadowlaunch.com
 ||shadowslaves.com
@@ -24154,6 +24161,7 @@ iipdigital.usembassy.gov
 ||turbo.com
 ||turbogvideos.com
 ||turbopages.org
+||turborepo.dev
 ||turborepo.org
 ||turbotax.com
 ||turkeyblocks.org
@@ -24482,6 +24490,9 @@ iipdigital.usembassy.gov
 ||v-av.com
 ||v.gd
 ||v.ps
+||v0.app
+||v0.com
+||v0.dev
 ||v2ex.co
 ||v2ph.com
 ||v2ray.cool
@@ -24637,7 +24648,9 @@ iipdigital.usembassy.gov
 ||vepornhd.club
 ||veporno.net
 ||vercel-dns.com
+||vercel-insights.com
 ||vercel-status.com
+||vercel-storage.com
 ||vercel.blog
 ||vercel.com
 ||vercel.dev
