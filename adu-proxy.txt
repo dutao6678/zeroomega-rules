@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-20 21:38:27 UTC
+! Generated: 2026-12-21 05:43:24 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -6658,6 +6658,7 @@ iipdigital.usembassy.gov
 ||arabysexy.mobi
 ||aranzadi.es
 ||arcadewank.com
+||arcane.com
 ||arcgis.com
 ||arcgisonline.com
 ||architectural-cadcam.com
@@ -7267,6 +7268,7 @@ iipdigital.usembassy.gov
 ||bancaintesa.ru
 ||bandag.cc
 ||bandag.com
+||bandletale.com
 ||bandpage.com
 ||bang-dream.com
 ||bang-movies.com
@@ -7390,7 +7392,9 @@ iipdigital.usembassy.gov
 ||bdsmtubexxx.com
 ||bdsmtv.cc
 ||beascoremodel.com
+||beastgames.com
 ||beastiegals.com
+||beastphilanthropy.org
 ||beastysexlinks.com
 ||beastythumbs.com
 ||beatbd.com
@@ -9781,6 +9785,7 @@ iipdigital.usembassy.gov
 ||compass-system.com
 ||compass-systems.com
 ||compass.is
+||competetft.com
 ||componentkit.org
 ||compose-spec.io
 ||compresspdf.new
@@ -11508,6 +11513,7 @@ iipdigital.usembassy.gov
 ||embs.org
 ||emc.com
 ||emcs.org
+||emea-competitiveops.com
 ||emerald.com
 ||emergingsolutions.com
 ||emojipedia.org
@@ -12302,6 +12308,7 @@ iipdigital.usembassy.gov
 ||feacbooke.com
 ||feacebook.com
 ||feanonlinear.com
+||feastables.com
 ||featurecam.com
 ||fecbbok.com
 ||fecbooc.com
@@ -14165,6 +14172,7 @@ iipdigital.usembassy.gov
 ||hex.pm
 ||hexatronik.com
 ||hexdocs.pm
+||hextechmayhem.com
 ||hey.boo
 ||heydoga.com
 ||heydouga.com
@@ -16415,6 +16423,7 @@ iipdigital.usembassy.gov
 ||kktv.com.tw
 ||kktv.me
 ||klik.me
+||kling.ai
 ||kmdhyy.com
 ||kmeleonbrowser.org
 ||kmff17.com
@@ -16903,6 +16912,7 @@ iipdigital.usembassy.gov
 ||lucasfilm.com
 ||luckysrv.de
 ||lululu.one
+||lunchly.com
 ||lunchwithpype.com
 ||luoli.info
 ||luotihg-tv.buzz
@@ -18276,6 +18286,9 @@ iipdigital.usembassy.gov
 ||mradx.net
 ||mray.club
 ||mrbdsm.com
+||mrbeast.store
+||mrbeastburger.com
+||mrbeastjobs.com
 ||mrchewsasianbeaver.com
 ||mrcong.com
 ||mrdeepfakes.com
@@ -20364,6 +20377,8 @@ iipdigital.usembassy.gov
 ||playporngame.com
 ||playporngames.com
 ||playpornogames.com
+||playriftbound.com
+||playruneterra.com
 ||playsexgames.xxx
 ||playsexygame.com
 ||playshow.io
@@ -21269,6 +21284,7 @@ iipdigital.usembassy.gov
 ||rbxtrk.com
 ||rcl07.xyz
 ||rclon.com
+||rdatasrv.net
 ||rdb.ru
 ||rdrom.ru
 ||rds-yes.buzz
@@ -21470,6 +21486,7 @@ iipdigital.usembassy.gov
 ||rexcha.com
 ||rexxx.org
 ||rf-sim-mobile.ru
+||rgmerch.io
 ||rgpub.io
 ||rhodeislandbmw.com
 ||rhyw.me
@@ -21481,19 +21498,25 @@ iipdigital.usembassy.gov
 ||rimg.com.tw
 ||rinvdh7.xyz
 ||riot-games.com
+||riot-store.co.kr
 ||riot.com
 ||riot.im
 ||riot.net
+||riotcdn.com
 ||riotcdn.net
+||riotesports.com
+||riotesportsdata.com
 ||riotforgegames.com
 ||riotgames.co.kr
 ||riotgames.com
 ||riotgames.info
+||riotgames.io
 ||riotgames.jp
 ||riotgames.net
 ||riotgames.tv
 ||riotpin.com
 ||riotpoints.com
+||riotsports.com
 ||ripple.com
 ||riseup.net
 ||risextube.com
@@ -22675,6 +22698,7 @@ iipdigital.usembassy.gov
 ||solveforx.com
 ||sonematic.net
 ||sonemic.com
+||songofnunu.com
 ||sonorousporn.com
 ||sony
 ||sony-africa.com
@@ -23450,6 +23474,7 @@ iipdigital.usembassy.gov
 ||tdev.by
 ||teacherfucksteens.com
 ||teachmyass.com
+||teamfighttactics.com
 ||teamneedforspeed.com
 ||teamskeet.com
 ||teamspeak-services.com
@@ -23526,6 +23551,7 @@ iipdigital.usembassy.gov
 ||telex.cc
 ||tellme.pw
 ||tellmewhygame.com
+||tellstones.com
 ||temetube.xyz
 ||temp-mail.org
 ||templatemonster.com
@@ -23647,6 +23673,7 @@ iipdigital.usembassy.gov
 ||theleakbay.com
 ||thelegendarystarfy.com
 ||thelittleslush.com
+||themageseeker.com
 ||theman.in
 ||themarvelexperiencetour.com
 ||themathsfactor.com
@@ -23654,6 +23681,7 @@ iipdigital.usembassy.gov
 ||themercury.com.au
 ||themessengeradelaide.com.au
 ||themilfmovies.com
+||themostdangerousgames.com
 ||themoviedb.org
 ||thenationalpulse.com
 ||thenewgirlspooping.com
@@ -24508,6 +24536,7 @@ iipdigital.usembassy.gov
 ||vagrantcloud.com
 ||vagrantup.com
 ||valor.com.br
+||valorantesports.com
 ||valoreconomico.com.br
 ||valorinveste.com
 ||valorinveste.com.br
@@ -25709,6 +25738,7 @@ iipdigital.usembassy.gov
 ||wildeberris.ru
 ||wildfanny.com
 ||wildfreevideos.com
+||wildriftesports.com
 ||wildxxxhardcore.com
 ||wiley.com
 ||wiliberes.ru
