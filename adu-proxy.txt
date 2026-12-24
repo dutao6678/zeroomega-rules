@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-24 13:56:03 UTC
+! Generated: 2026-12-24 22:57:37 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -7904,6 +7904,7 @@ iipdigital.usembassy.gov
 ||binance.vision
 ||binanceapi.com
 ||binancecnt.com
+||binancefuture.com
 ||binanceru.net
 ||binancezh.be
 ||binancezh.biz
@@ -10396,6 +10397,7 @@ iipdigital.usembassy.gov
 ||delltechnologies.com
 ||delltechnologiescapital.com
 ||delltechnologiesworld.com
+||delta-dubbing.online
 ||deltacredit.ru
 ||deluxe.com.hk
 ||delvenetworks.com
@@ -21382,6 +21384,7 @@ iipdigital.usembassy.gov
 ||redditlist.com
 ||redditmail.com
 ||redditstatus.com
+||reddituploads.com
 ||redfaptube.com
 ||redgifs.com
 ||redhat.com
@@ -24676,6 +24679,7 @@ iipdigital.usembassy.gov
 ||veporn.com
 ||vepornhd.club
 ||veporno.net
+||vercel-analytics.com
 ||vercel-dns.com
 ||vercel-insights.com
 ||vercel-status.com
@@ -24684,6 +24688,7 @@ iipdigital.usembassy.gov
 ||vercel.com
 ||vercel.dev
 ||vercel.events
+||vercel.link
 ||vercel.live
 ||vercel.pub
 ||vercel.sh
