@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-29 19:59:19 UTC
+! Generated: 2026-12-30 06:33:25 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -5484,8 +5484,11 @@ iipdigital.usembassy.gov
 ||adporn.cc
 ||adpornu.xyz
 ||ads-api.duolingo.com
+||ads-api.tiktok.com
 ||ads-pixiv.net
+||ads-sg.tiktok.com
 ||ads.sber.ru
+||ads.tiktok.com
 ||ads.viqeo.tv
 ||ads.yahoo.com
 ||ads.yandex.ru
@@ -6234,6 +6237,7 @@ iipdigital.usembassy.gov
 ||analtime.org
 ||analvids.com
 ||analytics-alv.google.com
+||analytics-sg.tiktok.com
 ||analytics.cloud.unity3d.com
 ||analytics.facebook.com
 ||analytics.tiktok.com
@@ -6691,6 +6695,7 @@ iipdigital.usembassy.gov
 ||applezh.com
 ||applf.com
 ||applfe.com
+||applicationinsights.azure.com
 ||applicationinsights.io
 ||applicationinsights.net
 ||applle.com
@@ -15242,7 +15247,6 @@ iipdigital.usembassy.gov
 ||imtintl.com
 ||imzog.com
 ||in-bank.ru
-||in.applicationinsights.azure.com
 ||inaporn.com
 ||inasian.club
 ||inbox.ru
@@ -15380,6 +15384,7 @@ iipdigital.usembassy.gov
 ||instgram.com
 ||instituteofwar.org
 ||insuyo.xyz
+||int-azure-api.net
 ||intagram.com
 ||intagrm.com
 ||intc.com
@@ -18739,6 +18744,7 @@ iipdigital.usembassy.gov
 ||namethatporn.com
 ||namethatpornad.com
 ||nan-net.com
+||nano.org
 ||nantobank.co.jp
 ||naoconto.com
 ||napiszex.com
@@ -21538,6 +21544,7 @@ iipdigital.usembassy.gov
 ||regiongold.com
 ||registerhulu.com
 ||registeridm.com
+||regprivate.ru
 ||reiporno.com
 ||relap.mail.ru
 ||relateiq.com
@@ -23169,6 +23176,7 @@ iipdigital.usembassy.gov
 ||starlink.com
 ||starott.com
 ||starplus.com
+||starrails.com
 ||starship-ent.com
 ||starsze.icu
 ||start.com
@@ -24615,6 +24623,7 @@ iipdigital.usembassy.gov
 ||usvimosquito.com
 ||usvimosquitoproject.com
 ||utdstc.com
+||utopia.cool
 ||uug22.com
 ||uug23.com
 ||uug25.com
@@ -25271,6 +25280,7 @@ iipdigital.usembassy.gov
 ||vmwservices.com
 ||vmwxw.com
 ||vnanchoi.ca
+||vneshtbank.ru
 ||vnware.net
 ||voa.gov
 ||voaafaanoromoo.com
@@ -25884,6 +25894,7 @@ iipdigital.usembassy.gov
 ||wimpmusic.com
 ||windows
 ||windows-int.net
+||windows-ppe.net
 ||windows.com
 ||windows.net
 ||windows.nl
@@ -27391,6 +27402,7 @@ iipdigital.usembassy.gov
 ||full:adeventtracker.spotify.com:@ads
 ||full:adfstat.yandex.ru:@ads
 ||full:adobeereg.com
+||full:ads-api.twitter.com:@ads
 ||full:ads-gate.wildberries.ru:@ads
 ||full:ads-img.mozilla.org:@ads
 ||full:ads-integration.rustore.ru:@ads
@@ -27480,7 +27492,6 @@ iipdigital.usembassy.gov
 ||full:crl.versign.net
 ||full:databank.worldbank.org
 ||full:datarouter.apps.netherrealm.com
-||full:dc.applicationinsights.azure.com:@telemetry
 ||full:dc.services.visualstudio.com:@telemetry
 ||full:deribit.cdn.prismic.io
 ||full:deutschewelle.h-cdn.com
@@ -27509,7 +27520,6 @@ iipdigital.usembassy.gov
 ||full:licdn.cn.cdn20.com
 ||full:link.theplatform.com
 ||full:live-patreon-marketing.pantheonsite.io
-||full:live.applicationinsights.azure.com:@telemetry
 ||full:log.strm.yandex.ru:@ads,@telemetry
 ||full:loyalnost-adv.ozon.ru:@ads
 ||full:marketing-info.wildberries.ru:@ads
@@ -27601,6 +27611,8 @@ iipdigital.usembassy.gov
 ||full:stats.rustore.ru:@ads,@telemetry
 ||full:stats.telega.info:@ads,@telemetry
 ||full:stats.vk-portal.net:@ads,@telemetry
+||full:stats.wordpress.com:@telemetry
+||full:stats.wp.com:@telemetry
 ||full:stdtime.gov.hk
 ||full:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 ||full:supercell.helpshift.com
@@ -27782,3 +27794,4 @@ iipdigital.usembassy.gov
 ||regexp:^epicgames-download\d\.akamaized\.net$
 ||regexp:^ewcdn[0-9]+\.nowe\.com$
 ||regexp:^hses[1-7]?\.akamaized\.net$
+||regexp:^productionresultssa\d+\.blob\.core\.windows\.net$
