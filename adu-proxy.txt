@@ -5,7 +5,7 @@
 ! Repository: https://github.com/dutao6678/zeroomega-rules
 ! Upstream 1: https://github.com/gfwlist/gfwlist
 ! Upstream 2: https://github.com/Loyalsoldier/v2ray-rules-dat
-! Generated: 2026-12-30 06:33:25 UTC
+! Generated: 2026-12-30 23:23:10 UTC
 ! ==================================================
 ! ################ ADU CUSTOM RULES ################
 ! ==================================================
@@ -5495,6 +5495,7 @@ iipdigital.usembassy.gov
 ||ads.yandex
 ||ads.youtube.com
 ||adsadvisor.io
+||adsbygoogle.com
 ||adsensecustomsearchads.com
 ||adsenseformobileapps.com
 ||adservice.google.com
@@ -8232,6 +8233,7 @@ iipdigital.usembassy.gov
 ||blurams.com
 ||blylq.buzz
 ||blz-contentstack.com
+||blzstatic.com
 ||bm-bank.ru
 ||bmi.ir
 ||bmia.org
@@ -19423,6 +19425,7 @@ iipdigital.usembassy.gov
 ||nudelive.com
 ||nudematurewomenpics.com
 ||nudemilfporn.com
+||nudeov.com
 ||nudes7.com
 ||nudespree.com
 ||nudeteen.org
@@ -21082,6 +21085,7 @@ iipdigital.usembassy.gov
 ||prostores.com
 ||prostudiobeatscybersale.com
 ||prothots.com
+||protobuf.dev
 ||protondb.com
 ||protonmail.ch
 ||protonmail.com
@@ -22092,6 +22096,7 @@ iipdigital.usembassy.gov
 ||screenwisetrends.com
 ||screenwisetrendspanel.com
 ||screw-my-wife.com
+||scriptcat.org
 ||scripts-for-ucoz.ru
 ||scrolller.com
 ||sculpoly.com
@@ -25980,6 +25985,7 @@ iipdigital.usembassy.gov
 ||wordpress.net
 ||wordpress.org
 ||wordpress.tv
+||workbuddy.ai
 ||workplace.com
 ||workplaceusecases.com
 ||worksmobile.com
